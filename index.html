@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PingZero | Infraestructura Tecnológica y Redes en Cuenca</title>
+    
+    <!-- Fuentes modernas -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- Íconos Phosphor -->
+    <script src="https://unpkg.com"></script>
+    <!-- Enlace a tu hoja de estilos CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Lienzo para los nodos animados del fondo -->
+    <canvas id="network-canvas"></canvas>
+
+    <!-- Barra de Navegación Fija -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo brand-font">
+                <i class="ph-fill ph-share-network"></i>
+                PingZero
+            </a>
+            <ul class="nav-links">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#catalogo">Equipamiento</a></li>
+                <li><a href="#paquetes">Paquetes</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+            <a href="#contacto" class="btn-cyan">Cotizar Proyecto</a>
+        </div>
+    </header>
+
+    <!-- Sección Principal (Hero) -->
+    <section class="hero">
+        <div>
+            <div class="badge-green">
+                <i class="ph-fill ph-map-pin"></i> Soluciones TIC en Cuenca y la Región Austral
+            </div>
+            <h1>Transformamos conexiones improvisadas en <span>ecosistemas digitales</span> de alto rendimiento.</h1>
+            <p>Diseño, cableado estructurado certificado, arquitecturas cliente-servidor y videovigilancia IP para empresas y comercios que buscan estabilidad y estética impecable.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me." target="_blank" class="btn-cyan">
+                    <i class="ph-bold ph-whatsapp-logo"></i> Solicitar Inspección Gratis
+                </a>
+                <a href="#paquetes" class="btn-outline">
+                    Ver Paquetes y Ofertas
+                </a>
+            </div>
+        </div>
+
+        <!-- Objeto Central Flotante -->
+        <div class="hero-visual">
+            <div class="server-hub">
+                <i class="ph-duotone ph-hard-drives main-icon"></i>
+                <span class="hub-title">NÚCLEO PINGZERO</span>
+                <span class="hub-status">● Latencia 0ms / 100% Activo</span>
+
+                <div class="floating-node node-1">
+                    <i class="ph-fill ph-plugs-connected icon-green"></i>
+                    <span>Norma T568B</span>
+                </div>
+                <div class="floating-node node-2">
+                    <i class="ph-fill ph-security-camera icon-cyan"></i>
+                    <span>CCTV IP 24/7</span>
+                </div>
+                <div class="floating-node node-3">
+                    <i class="ph-fill ph-wifi-high icon-green"></i>
+                    <span>Wi-Fi 6 / Gigabit</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barra de Garantía y Confianza -->
+    <div class="trust-wrapper">
+        <div class="trust-bar reveal">
+            <div class="trust-item">
+                <i class="ph-bold ph-certificate"></i>
+                <div>
+                    <strong>Norma TIA/EIA-568B</strong>
+                    <div class="trust-sub">Cableado estructurado</div>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="ph-bold ph-check-circle"></i>
+                <div>
+                    <strong>100% Testeado</strong>
+                    <div class="trust-sub">Continuidad punto a punto</div>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="ph-bold ph-shield-check"></i>
+                <div>
+                    <strong>Trabajo por Etapas</strong>
+                    <div class="trust-sub">Saldo contra entrega</div>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="ph-bold ph-headset"></i>
+                <div>
+                    <strong>Soporte en Cuenca</strong>
+                    <div class="trust-sub">Sector Balzay y toda la ciudad</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="reveal">
+        <div class="section-header">
+            <h2>Servicios Profesionales Llave en Mano</h2>
+            <p>Ejecutamos metodologías estandarizadas de ingeniería desde el levantamiento en sitio hasta la certificación final.</p>
+        </div>
+        <div class="grid-4">
+            <div class="tilt-card">
+                <div class="card-icon"><i class="ph-bold ph-git-commit"></i></div>
+                <h3>Cableado Estructurado</h3>
+                <p>Tendido UTP Cat 5e, 6 y 6A con canalización PVC oculta, separación de líneas eléctricas, ponchado T568B y etiquetado normado.</p>
+            </div>
+            <div class="tilt-card">
+                <div class="card-icon"><i class="ph-bold ph-database"></i></div>
+                <h3>Redes y Servidores</h3>
+                <p>Configuración de routers/switches, IP estáticas y arquitectura cliente-servidor para facturación, inventarios y bases de datos locales.</p>
+            </div>
+            <div class="tilt-card">
+                <div class="card-icon"><i class="ph-bold ph-video-camera"></i></div>
+                <h3>Videovigilancia IP</h3>
+                <p>Instalación estratégica de cámaras Domo, Bala y PTZ con visión nocturna y monitoreo remoto 24/7 desde PC o smartphone.</p>
+            </div>
+            <div class="tilt-card">
+                <div class="card-icon"><i class="ph-bold ph-wrench"></i></div>
+                <h3>Hardware y Soporte</h3>
+                <p>Suministro de equipos empresariales, impresoras en red, optimización de computadoras y mantenimiento preventivo escalable.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Catálogo Interactivo -->
+    <section id="catalogo" class="reveal">
+        <div class="section-header">
+            <h2>Catálogo de Equipamiento Certificado</h2>
+            <p>Comercializamos hardware y componentes de marcas líderes para garantizar durabilidad y rendimiento.</p>
+        </div>
+
+        <div class="tabs-container">
+            <button class="tab-btn active" onclick="openTab(event, 'redes')">Redes Activas</button>
+            <button class="tab-btn" onclick="openTab(event, 'cableado')">Cableado y Canalización</button>
+            <button class="tab-btn" onclick="openTab(event, 'computo')">Cómputo y Servidores</button>
+            <button class="tab-btn" onclick="openTab(event, 'seguridad')">Seguridad y Oficina</button>
+        </div>
+
+        <!-- Pestaña 1: Redes -->
+        <div id="redes" class="catalog-content active">
+            <div class="product-card">
+                <i class="ph-duotone ph-router product-icon"></i>
+                <h3>TP-Link Archer AX6000</h3>
+                <p class="product-desc">Router empresarial Wi-Fi 6 de ultra velocidad y largo alcance.</p>
+                <span class="tag-spec">Wi-Fi 6 / Alto Rendimiento</span>
+            </div>
+            <div class="product-card">
+                <i class="ph-duotone ph-arrows-split product-icon"></i>
+                <h3>Switch Gigabit Dahua</h3>
+                <p class="product-desc">Modelo DH-PFS3005-5ET de 5 puertos y modelos gestionables PoE.</p>
+                <span class="tag-spec">5 a 48 Puertos / PoE</span>
+            </div>
+            <div class="product-card">
+                <i class="ph-duotone ph-broadcast product-icon"></i>
+                <h3>Access Points Empresariales</h3>
+                <p class="product-desc">Cobertura inalámbrica estable para oficinas, locales y bodegas.</p>
+                <span class="tag-spec">Wi-Fi 5 / Wi-Fi 6 / Wi-Fi 7</span>
+            </div>
+        </div>
+
+        <!-- Pestaña 2: Cableado -->
+        <div id="cableado" class="catalog-content">
+            <div class="product-card">
+                <i class="ph-duotone ph-cable-car product-icon"></i>
+                <h3>Cableado UTP Cat 6 / 6A</h3>
+                <p class="product-desc">Bobinas certificadas de cobre puro, jacks Keystone y patch cords.</p>
+                <span class="tag-spec">Certificación TIA/EIA</span>
+            </div>
+            <div class="product-card">
+                <i class="ph-duotone ph-columns product-icon"></i>
+                <h3>Canaletas PVC Dexson</h3>
+                <p class="product-desc">Canalización estética de 40×25 mm, tubería EMT y fijación mecánica.</p>
+                <span class="tag-spec">Protección Perimetral</span>
+            </div>
+            <div class="product-card">
+                <i class="ph-duotone ph-wall product-icon"></i>
+                <h3>Racks y Patch Panels</h3>
+                <p class="product-desc">Racks murales y de piso, faceplates, cajas superficiales y organizadores.</p>
+                <span class="tag-spec">Ordenamiento Técnico</span>
+            </div>
+        </div>
+
+        <!-- Pestaña 3: Cómputo -->
+        <div id="computo" class="catalog-content">
+            <div class="product-card">
+                <i class="ph-duotone ph-laptop product-icon"></i>
+                <h3>Lenovo Yoga 6 & ASUS Vivobook</h3>
+                <p class="product-desc">Procesadores Ryzen 7, 16 GB RAM y almacenamiento 1 TB SSD NVMe.</p>
+                <span class="tag-spec">Alto Procesamiento</span>
+            </div>
+            <div class="product-card">
+                <i class="ph-duotone ph-desktop-tower product-icon"></i>
+                <h3>Estaciones de Trabajo y Servidores</h3>
+                <p class="product-desc">PC corporativas y servidores dedicados para centralización de datos.</p>
+                <span class="tag-spec">Arquitectura Cliente-Servidor</span>
+            </div>
+        </div>
+
+        <!-- Pestaña 4: Seguridad -->
+        <div id="seguridad" class="catalog-content">
+            <div class="product-card">
+                <i class="ph-duotone ph-security-camera product-icon"></i>
+                <h3>Cámaras IP TP-Link Tapo C200</h3>
+                <p class="product-desc">Monitoreo 24/7 con visión nocturna, detección de movimiento y NVR.</p>
+                <span class="tag-spec">Acceso Remoto Móvil</span>
+            </div>
+            <div class="product-card">
+                <i class="ph-duotone ph-printer product-icon"></i>
+                <h3>Epson EcoTank L3250 en Red</h3>
+                <p class="product-desc">Impresoras multifunción compartidas, sistemas POS y respaldo UPS.</p>
+                <span class="tag-spec">Productividad de Oficina</span>
+            </div>
+            <div class="product-card">
+                <i class="ph-duotone ph-toolbox product-icon"></i>
+                <h3>Kits de Certificación RJ45</h3>
+                <p class="product-desc">Ponchadoras profesionales y testers de continuidad punto a punto.</p>
+                <span class="tag-spec">Herramientas TIC</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Paquetes Promocionales -->
+    <section id="paquetes" class="reveal">
+        <div class="section-header">
+            <h2>Paquetes Promocionales</h2>
+            <p>Soluciones integrales diseñadas para adaptarse al tamaño y presupuesto de tu negocio.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <!-- Plan 1 -->
+            <div class="price-card">
+                <div>
+                    <h3 class="plan-title cyan-text">Pack Emprendedor LAN</h3>
+                    <p class="plan-sub">Hasta 4 puntos de red certificados</p>
+                    <ul class="price-list">
+                        <li><i class="ph-bold ph-check"></i> Levantamiento técnico en sitio</li>
+                        <li><i class="ph-bold ph-check"></i> Cableado estructurado UTP Cat 6</li>
+                        <li><i class="ph-bold ph-check"></i> Canalización PVC y ponchado T568B</li>
+                        <li><i class="ph-bold ph-check"></i> Certificación con tester RJ45 y etiquetado</li>
+                        <li><i class="ph-bold ph-check"></i> Configuración de router/switch</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="promo-box">🎁 15% OFF en mano de obra + Inspección gratis en Cuenca</div>
+                    <a href="https://wa.me." target="_blank" class="btn-outline full-btn">Cotizar Pack</a>
+                </div>
+            </div>
+
+            <!-- Plan 2 (Destacado) -->
+            <div class="price-card featured">
+                <div class="popular-badge">MÁS POPULAR</div>
+                <div>
+                    <h3 class="plan-title green-text">Solución Integral + Seguridad</h3>
+                    <p class="plan-sub">Control total y monitoreo 24/7</p>
+                    <ul class="price-list">
+                        <li><i class="ph-bold ph-check"></i> <strong>1 Servidor + Estaciones Cliente</strong></li>
+                        <li><i class="ph-bold ph-check"></i> Red cableada estructurada Cat 6</li>
+                        <li><i class="ph-bold ph-check"></i> <strong>Sistema de 4 Cámaras IP</strong> con app móvil</li>
+                        <li><i class="ph-bold ph-check"></i> Integración de impresora en red</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="promo-box">🎁 Kit de herramientas de red de regalo + 3 meses de soporte remoto gratis</div>
+                    <a href="https://wa.me." target="_blank" class="btn-cyan full-btn">Contratar Solución</a>
+                </div>
+            </div>
+
+            <!-- Plan 3 -->
+            <div class="price-card">
+                <div>
+                    <h3 class="plan-title cyan-text">Renovación Corporativa</h3>
+                    <p class="plan-sub">Equipamiento tecnológico por volumen</p>
+                    <ul class="price-list">
+                        <li><i class="ph-bold ph-check"></i> Lotes de laptops y PC de escritorio</li>
+                        <li><i class="ph-bold ph-check"></i> Routers Wi-Fi 6 y Switches Gigabit</li>
+                        <li><i class="ph-bold ph-check"></i> Migración segura de datos incluida</li>
+                        <li><i class="ph-bold ph-check"></i> Configuración completa en red local</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="promo-box">🎁 Precios preferenciales por volumen + Garantía directa</div>
+                    <a href="https://wa.me." target="_blank" class="btn-outline full-btn">Pedir Proforma</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Nosotros y Socios -->
+    <section id="nosotros" class="reveal">
+        <div class="about-grid">
+            <div>
+                <div class="badge-green">Identidad Corporativa</div>
+                <h2 class="about-title">Excelencia técnica en el sur del Ecuador</h2>
+                <p class="about-text">
+                    En <strong>PingZero</strong> nacemos con el propósito de eliminar las brechas de conectividad inestable en los negocios modernos de Cuenca, garantizando protección de datos y estética impecable en cada instalación.
+                </p>
+                <p class="about-text">
+                    <strong>Modalidad transparente:</strong> Operamos por etapas claras (anticipo destinado a equipamiento certificado y saldo contra entrega una vez verificada la conformidad total).
+                </p>
+            </div>
+
+            <div>
+                <h3 class="partners-title">Equipo Directivo y Socios</h3>
+                <div class="partners-grid">
+                    <div class="partner-chip">
+                        <div class="partner-avatar">TB</div>
+                        <div><strong>Tito Bueno</strong><div class="partner-role">Socio Fundador</div></div>
+                    </div>
+                    <div class="partner-chip">
+                        <div class="partner-avatar">PD</div>
+                        <div><strong>Paula Duchi</strong><div class="partner-role">Socia Fundadora</div></div>
+                    </div>
+                    <div class="partner-chip">
+                        <div class="partner-avatar">AG</div>
+                        <div><strong>Anthony Gonzales</strong><div class="partner-role">Socio Fundador</div></div>
+                    </div>
+                    <div class="partner-chip">
+                        <div class="partner-avatar">SG</div>
+                        <div><strong>Siorely Guamán</strong><div class="partner-role">Socia Fundadora</div></div>
+                    </div>
+                    <div class="partner-chip">
+                        <div class="partner-avatar">CG</div>
+                        <div><strong>Carla Guasha</strong><div class="partner-role">Socia Fundadora</div></div>
+                    </div>
+                    <div class="partner-chip">
+                        <div class="partner-avatar">JS</div>
+                        <div><strong>Juan Sarmiento</strong><div class="partner-role">Socio Fundador</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="reveal">
+        <div class="contact-box">
+            <div>
+                <h2 class="contact-title">Inicia tu proyecto hoy</h2>
+                <p class="contact-sub">Déjanos tus datos y un especialista se comunicará contigo de inmediato.</p>
+                
+                <form onsubmit="enviarWhatsApp(event)">
+                    <div class="form-group">
+                        <input type="text" id="nombre" placeholder="Tu Nombre o Empresa" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="servicio">
+                            <option value="Pack Emprendedor LAN">Pack Emprendedor LAN (Hasta 4 puntos)</option>
+                            <option value="Solución Integral + Seguridad">Solución Integral Cliente-Servidor + Seguridad</option>
+                            <option value="Cableado Estructurado / Redes">Cableado Estructurado y Redes</option>
+                            <option value="Videovigilancia IP">Videovigilancia IP 24/7</option>
+                            <option value="Compra de Equipamiento">Compra de Equipamiento / Hardware</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-cyan full-btn">
+                        <i class="ph-bold ph-paper-plane-tilt"></i> Enviar Solicitud por WhatsApp
+                    </button>
+                </form>
+            </div>
+
+            <div class="contact-details">
+                <div class="contact-info-item">
+                    <i class="ph-fill ph-map-pin"></i>
+                    <div>
+                        <strong>Ubicación</strong>
+                        <div class="info-gray">Sector Balzay, Cuenca - Ecuador</div>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <i class="ph-fill ph-phone-call"></i>
+                    <div>
+                        <strong>Teléfonos Directos</strong>
+                        <div class="info-gray">099 2689 345 / 2893668</div>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <i class="ph-fill ph-envelope-simple"></i>
+                    <div>
+                        <strong>Correo Corporativo</strong>
+                        <div class="info-gray">ping.zero@gmail.com</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página y WhatsApp Flotante -->
+    <footer>
+        © 2026 PingZero - Infraestructura Tecnológica y Redes Estructuradas | Cuenca, Ecuador.
+    </footer>
+
+    <a href="https://wa.me." target="_blank" class="whatsapp-float" title="Chatear por WhatsApp">
+        <i class="ph-fill ph-whatsapp-logo"></i>
+    </a>
+
+    <!-- Enlace a tu archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
